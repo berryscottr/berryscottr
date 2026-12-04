@@ -176,9 +176,10 @@ footer{text-align:center;color:var(--muted);font-size:13.5px;padding:24px 0 48px
     <div class="wrap" style="position:relative">
       <div class="eyebrow"><span>~/berryscottr $</span> whoami → Backend &amp; Data Engineer · Atlanta, GA</div>
       <h1>I'm a backend engineer with a focus on <em>data integrity</em> and <em>reliable processes</em>.</h1>
-      <p class="lede">I've spent eight years in backend, data, and platform engineering. Right now I'm at The Home Depot, writing Go for a platform that handles over 2 billion requests a day. In my spare time I build apps for my pool league and for BookTok readers, and I've done a pairs-trading research project.</p>
+      <p class="lede">I've spent eight years in backend, data, and platform engineering. Right now I'm at The Home Depot, writing Go for a platform that handles over 2 billion requests a day. In my spare time I built a free public map of solvents linked to Parkinson's disease, along with apps for my pool league and for BookTok readers and a pairs-trading research project.</p>
       <div class="ctas">
-        <a class="btn primary" href="https://magic-8ball.up.railway.app/demo">▶ Try Magic 8-Ball</a>
+        <a class="btn primary" href="https://berryscottr.github.io/parkinsons-risk-factors/">▶ Search the Parkinson's map</a>
+        <a class="btn" href="https://magic-8ball.up.railway.app/demo">🎱 Try Magic 8-Ball</a>
         <a class="btn" href="https://shelved.up.railway.app">📚 Play Shelved</a>
         <a class="btn" href="quant/">📈 Explore Pairs Engine</a>
         <a class="btn" href="https://github.com/berryscottr">GitHub ↗</a>
@@ -199,11 +200,11 @@ footer{text-align:center;color:var(--muted);font-size:13.5px;padding:24px 0 48px
       <p class="sub">Each one links to something you can open or check.</p>
       <div class="cards">
         <div class="card"><div class="ico">⚙️</div><h3>Production Go backends</h3><p>APIs and services that make live traffic decisions at enterprise scale, with OpenAPI contracts, Prometheus metrics, and incident ownership.</p><div class="proof">Watchdog · Bifrost · Magic 8-Ball · Shelved</div></div>
-        <div class="card"><div class="ico">📐</div><h3>Statistical rigor</h3><p>Walk-forward testing, pre-registration, Deflated Sharpe, and overfitting probability. I publish the results even when they're disappointing.</p><div class="proof">Pairs Engine · M.S. Data Science</div></div>
-        <div class="card"><div class="ico">🚢</div><h3>End-to-end ownership</h3><p>I take an app from someone's problem to a live site, and handle the data model, security, CI/CD, hosting, and docs along the way.</p><div class="proof">Magic 8-Ball, in use since 2022 · Shelved, live daily</div></div>
+        <div class="card"><div class="ico">📐</div><h3>Statistical rigor</h3><p>Walk-forward testing, pre-registration, Deflated Sharpe, and overfitting probability. I publish the results even when they're disappointing.</p><div class="proof">Pairs Engine · Parkinson's map clusters · M.S. Data Science</div></div>
+        <div class="card"><div class="ico">🚢</div><h3>End-to-end ownership</h3><p>I take an app from someone's problem to a live site, and handle the data model, security, CI/CD, hosting, and docs along the way.</p><div class="proof">Parkinson's map, open source · Magic 8-Ball, in use since 2022 · Shelved, live daily</div></div>
         <div class="card"><div class="ico">🛡️</div><h3>Reliability &amp; CI/CD</h3><p>CI as the deploy gate: race-enabled tests against real databases, vulnerability scans, browser smoke tests, and branch policies enforced in code.</p><div class="proof">GitHub Actions · Railway · GKE · Shelved CI</div></div>
-        <div class="card"><div class="ico">🧪</div><h3>Data engineering</h3><p>Resumable, validated ingestion pipelines; Parquet and BigQuery; NLP and ML classification applied to messy operational data.</p><div class="proof">Migration ETL · market-data ingest</div></div>
-        <div class="card"><div class="ico">🤖</div><h3>AI-assisted engineering</h3><p>Repos built so coding agents can work safely: per-package guides, architecture decision records, project skills, and hard guardrails. AI writes the first draft, and both a person and CI check it.</p><div class="proof">All three flagship projects · Shelved puzzle skill</div></div>
+        <div class="card"><div class="ico">🧪</div><h3>Data engineering</h3><p>Resumable, validated ingestion pipelines; Parquet and BigQuery; NLP and ML classification applied to messy operational data.</p><div class="proof">Migration ETL · market-data ingest · Parkinson's map (EPA + 22 states)</div></div>
+        <div class="card"><div class="ico">🤖</div><h3>AI-assisted engineering</h3><p>Repos built so coding agents can work safely: per-package guides, architecture decision records, project skills, and hard guardrails. AI writes the first draft, and both a person and CI check it.</p><div class="proof">All four flagship projects · Shelved puzzle skill</div></div>
       </div>
     </div>
   </section>
@@ -212,10 +213,27 @@ footer{text-align:center;color:var(--muted);font-size:13.5px;padding:24px 0 48px
     <div class="wrap">
       <div class="kicker">Featured work</div>
       <h2>Things I've built</h2>
-      <p class="sub">The code for these is private, but the apps are live and you can try them.</p>
+      <p class="sub">All four are live and you can try them. The Parkinson's map is open source; the code for the other three is private.</p>
 
       <article class="project">
-        <a class="shot" href="https://magic-8ball.up.railway.app/demo"><img src="assets/m8b.png" alt="Magic 8-Ball live demo on desktop and phone"></a>
+        <a class="shot" href="https://berryscottr.github.io/parkinsons-risk-factors/"><img src="assets/parkinsons-map.png" alt="Parkinson's Risk Factor Map on desktop and phone"></a>
+        <div>
+          <span class="badge"><span class="dot" style="background:#cf6b30;box-shadow:0 0 0 4px rgba(207,107,48,.22)"></span>Live · open source</span>
+          <h3>🗺️ Parkinson's Risk Factor Map</h3>
+          <p>A free map of two solvents, TCE and PCE, that large studies link to Parkinson's disease. Search any US address, now or with the years you lived there, to see what EPA and state records show nearby, a plain-language concern level, and what you can do next. Live since December 4, 2026.</p>
+          <ul>
+            <li><b>Pipeline over messy public records:</b> four EPA datasets (TRI back to 1987, Superfund, AirToxScreen, drinking-water violations) plus cleanup records from 22 states, read from CSV exports, ArcGIS services and site PDFs into about 18,400 dated places</li>
+            <li><b>Scored against the whole country:</b> each search is ranked by population across all 84,778 census tracts; local Moran's I with a false-discovery-rate cutoff shows whether a whole area scores high</li>
+            <li><b>Written for older readers:</b> short cards with details folded away, address suggestions as you type, and a share button that sends only the town, level and score; one orange scale checked for color-vision deficiency in light and dark</li>
+            <li><b>Static and private:</b> GitHub Pages with no backend, cookies or trackers, a strict CSP, and 97 tests in CI before every deploy</li>
+          </ul>
+          <div class="stack"><span>Python</span><span>JavaScript</span><span>MapLibre GL</span><span>GeoJSON</span><span>GitHub Pages</span><span>GitHub Actions</span></div>
+          <div class="ctas"><a class="btn primary" href="https://berryscottr.github.io/parkinsons-risk-factors/">▶ Search an address</a><a class="btn" href="https://github.com/berryscottr/parkinsons-risk-factors">Source on GitHub ↗</a></div>
+        </div>
+      </article>
+
+      <article class="project flip">
+        <a class="shot" href="https://magic-8ball.up.railway.app/demo"><img src="assets/m8b.png" alt="Magic 8-Ball live demo on desktop and phone" loading="lazy"></a>
         <div>
           <span class="badge"><span class="dot"></span>Live · private beta</span>
           <h3>🎱 Magic 8-Ball</h3>
@@ -231,7 +249,7 @@ footer{text-align:center;color:var(--muted);font-size:13.5px;padding:24px 0 48px
         </div>
       </article>
 
-      <article class="project flip">
+      <article class="project">
         <a class="shot" href="https://shelved.up.railway.app"><img src="assets/shelved.png" alt="Shelved daily puzzle on desktop and phone" loading="lazy"></a>
         <div>
           <span class="badge"><span class="dot" style="background:#e0a458;box-shadow:0 0 0 4px rgba(224,164,88,.22)"></span>Live · new puzzle daily</span>
@@ -248,8 +266,8 @@ footer{text-align:center;color:var(--muted);font-size:13.5px;padding:24px 0 48px
         </div>
       </article>
 
-      <article class="project">
-        <a class="shot" href="quant/"><img src="assets/quant.png" alt="Pairs Engine interactive research results site"></a>
+      <article class="project flip">
+        <a class="shot" href="quant/"><img src="assets/quant.png" alt="Pairs Engine interactive research results site" loading="lazy"></a>
         <div>
           <span class="badge" style="--x:1"><span class="dot" style="background:#3b82f6;box-shadow:0 0 0 4px rgba(59,130,246,.2)"></span>Research complete · simulated</span>
           <h3>📈 Pairs Engine</h3>
@@ -307,7 +325,7 @@ footer{text-align:center;color:var(--muted);font-size:13.5px;padding:24px 0 48px
       <div class="skills">
         <div class="skill"><h4>Languages</h4><div class="tags"><span class="hi">Go</span><span class="hi">Python</span><span class="hi">SQL</span><span>Bash</span><span>Rust</span><span>Scala</span></div></div>
         <div class="skill"><h4>Backend</h4><div class="tags"><span class="hi">REST &amp; OpenAPI</span><span class="hi">PostgreSQL</span><span>GraphQL clients</span><span>htmx / server-rendered UI</span><span>Distributed systems</span></div></div>
-        <div class="skill"><h4>Data &amp; ML</h4><div class="tags"><span class="hi">BigQuery</span><span class="hi">Statistics &amp; time series</span><span>Polars · NumPy · Numba</span><span>Kafka</span><span>Spark · Hadoop</span><span>NLP</span><span>ML classification</span><span>Integer programming</span></div></div>
+        <div class="skill"><h4>Data &amp; ML</h4><div class="tags"><span class="hi">BigQuery</span><span class="hi">Statistics &amp; time series</span><span>Polars · NumPy · Numba</span><span>Kafka</span><span>Spark · Hadoop</span><span>NLP</span><span>ML classification</span><span>Integer programming</span><span>Spatial statistics</span><span>GeoJSON · MapLibre</span></div></div>
         <div class="skill"><h4>Cloud &amp; Ops</h4><div class="tags"><span class="hi">Kubernetes · GKE</span><span class="hi">Docker</span><span class="hi">GitHub Actions</span><span>Terraform</span><span>Ansible</span><span>AWS</span><span>Prometheus · Grafana</span><span>Linux</span></div></div>
       </div>
     </div>

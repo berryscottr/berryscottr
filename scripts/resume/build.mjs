@@ -25,7 +25,7 @@ const css = `
 @page { size: Letter; margin: 0.45in 0.55in; }
 * { box-sizing: border-box; }
 html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-body { margin: 0; font: 9.3pt/1.38 Inter, "Segoe UI", Arial, sans-serif; color: #1f2937; }
+body { margin: 0; font: 9.3pt/1.34 Inter, "Segoe UI", Arial, sans-serif; color: #1f2937; }
 a { color: inherit; text-decoration: none; }
 h1 { font-size: 23pt; letter-spacing: .5px; margin: 0; color: #0f172a; font-weight: 800; }
 .title { margin: 2px 0 0; font-size: 11.5pt; color: #0369a1; }

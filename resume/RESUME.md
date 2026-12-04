@@ -58,29 +58,34 @@ Backend and platform engineer with 8 years of experience building and operating 
 
 ## Projects
 
+### Parkinson's Risk Factor Map — free US map of solvents linked to Parkinson's | 2026 – Present
+
+*Python, JavaScript, MapLibre GL, GitHub Actions* · Live: [berryscottr.github.io/parkinsons-risk-factors](https://berryscottr.github.io/parkinsons-risk-factors/)
+
+- Built an open-source Python pipeline that turns four EPA datasets and cleanup records from 22 states (CSV exports, ArcGIS services, site PDFs) into about 18,400 dated places on a static map, designed for older and colorblind readers, with no trackers and 97 tests gating each deploy
+- Rank each search by population across all 84,778 US census tracts and flag spatial clusters with local Moran's I under a false-discovery-rate cutoff; the copy reports associations, never personal risk
+
 ### Magic 8-Ball — live web app for APA pool league teams | 2022 – Present
 
 *Go, PostgreSQL, htmx, Docker, GitHub Actions, Railway* · Live demo: [magic-8ball.up.railway.app/demo](https://magic-8ball.up.railway.app/demo)
 
 - Built and run a production web app, in private beta with real league teams, for attendance, legal-lineup checks, and match-night tools. Rosters, skill levels, and schedules sync from the APA's GraphQL API every 15 minutes
-- Hardened it for the public internet: APA sign-in without storing passwords, hashed session tokens, a strict Content Security Policy, same-origin checks on writes, rate limiting, and parameterized SQL
-- Made CI the deploy gate: staticcheck, race-enabled tests against Postgres with a coverage floor, govulncheck, Docker builds, and headless-Chrome smoke tests, with separate dev and production environments
+- Hardened it for the public internet (APA sign-in without storing passwords, hashed session tokens, strict CSP, same-origin writes, rate limits, parameterized SQL) and made CI the deploy gate: staticcheck, race tests on Postgres with a coverage floor, govulncheck, and headless-Chrome smoke tests
 - Moved it from a Go Discord bot with Python helpers to an all-Go web app in a ~29 MB distroless image, with parity tests against the original outputs and 21 architecture decision records
 
 ### Shelved — daily word puzzle for BookTok readers | 2026 – Present
 
 *Go, PostgreSQL, JavaScript, Claude Code, Docker, Railway* · Live: [shelved.up.railway.app](https://shelved.up.railway.app)
 
-- Launched and run a free daily puzzle game (Go, Postgres, framework-free front end, no player accounts or trackers). A Claude Code skill drafts 30-day puzzle batches, CI validates each batch, and rejecting a day on the dev site reschedules the rest
-- Gated every deploy on CI (staticcheck, race tests on Postgres, coverage floor, govulncheck, headless-Chrome smoke tests), with a strict CSP, a dev-only admin proven absent from production by tests, and 20 decision records
+- Launched and run a free daily puzzle game with no player accounts or trackers. A Claude Code skill drafts 30-day puzzle batches, CI validates each one, and rejecting a day on the dev site reschedules the rest
+- Gated every deploy on CI (race tests on Postgres, coverage floor, govulncheck, browser smoke tests), with a strict CSP and 20 decision records
 
 ### Pairs Engine — statistical-arbitrage research platform | 2026 – Present
 
 *Python, Polars, NumPy, Numba, statsmodels, Parquet, Astro* · Results: [berryscottr.github.io/berryscottr/quant](https://berryscottr.github.io/berryscottr/quant/)
 
 - Scan 1,000 to 3,000 US stocks each week for cointegrated pairs using vectorized Engle-Granger and ADF tests, verified against statsmodels, on resumable, validated minute-bar data ingestion
-- Built a walk-forward, minute-bar backtester with realistic costs and no look-ahead. All 4,699 configurations tried are logged for Deflated Sharpe and overfitting-probability checks, and a one-shot holdout was read against pre-registered pass bands
-- Engineered for reproducibility: bit-identical results regardless of worker count, provenance fingerprints on every derived artifact, and more than 140 automated tests
+- Built a walk-forward minute-bar backtester with no look-ahead, logged all 4,699 configurations tried for Deflated Sharpe and overfitting checks, and read a one-shot holdout against pre-registered bands (140+ tests)
 
 ## Education
 
@@ -90,8 +95,8 @@ Machine learning and cybersecurity concentration; GPA 3.63. Research project on 
 
 ### Georgia Institute of Technology — Bachelor of Science in Industrial Engineering | 2018
 
-Quality and statistics concentration. Senior design project with TUG Technologies, an integer-programming platform to improve assembly-line efficiency, won Overall Best Project in Georgia Tech Industrial Engineering.
+Quality and statistics concentration. Senior design project with TUG Technologies, an integer-programming optimizer for assembly lines, won Overall Best Project.
 
 ## Activities & Volunteering
 
-Competitive swimmer · Billiards team captain · Former swim team head coach and swimming referee · Math tutor · Trees Atlanta volunteer · Special Olympics fundraiser and donor
+Competitive swimmer · Billiards team captain · Former swim coach and referee · Math tutor · Trees Atlanta volunteer · Special Olympics fundraiser

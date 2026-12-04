@@ -19,7 +19,28 @@
 
 ## 🚀 Featured work
 
-All three flagship projects are private repos. Each one has a public demo you can open right now.
+Each of these four projects has something you can open right now. The Parkinson's map is a public repo; the other three are private.
+
+### 🗺️ Parkinson's Risk Factor Map: a free US map of solvents linked to Parkinson's
+
+<a href="https://berryscottr.github.io/parkinsons-risk-factors/"><img src="docs/assets/parkinsons-map.png" alt="Parkinson's Risk Factor Map: desktop and phone views of the live map" width="100%"></a>
+
+<p>
+  <a href="https://berryscottr.github.io/parkinsons-risk-factors/"><img src="https://img.shields.io/badge/▶%20Search%20an%20address-live%20map-cf6b30?style=flat-square" alt="Live map"></a>
+  <a href="https://github.com/berryscottr/parkinsons-risk-factors"><img src="https://img.shields.io/badge/Source-public%20repo-181717?style=flat-square&logo=github&logoColor=white" alt="Source"></a>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript%20(no%20framework)-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="Vanilla JavaScript">
+  <img src="https://img.shields.io/badge/MapLibre%20GL-396CB2?style=flat-square&logo=maplibre&logoColor=white" alt="MapLibre GL">
+  <img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+</p>
+
+Two dry-cleaning and degreasing solvents, TCE and PCE, are linked to Parkinson's disease in large studies. This map gathers their documented sources from EPA and state records in one place. Search any US address, now or with the years you lived there, to see what the records show nearby, a plain-language concern level, and what you can do next. It's free and saves nothing you type. Live since December 4, 2026.
+
+- **A pipeline over messy public records:** Python reads four EPA datasets (the Toxics Release Inventory back to 1987, Superfund decision documents, AirToxScreen air estimates and drinking-water violations) plus cleanup records from 22 states, which arrive as CSV exports, ArcGIS services and even site PDFs. The output is about 18,400 mapped places with the years each was active, and each state's records keep that state's own wording.
+- **Scored against the whole country:** every search gets a concern level ranked by population across all 84,778 census tracts, so most places read "no" or "low". Local Moran's I (999 permutations, with a false-discovery-rate cutoff) shows whether a whole area scores high or just one tract. The page calls these associations and never estimates anyone's personal risk.
+- **Written for older readers:** short cards with the detail folded away, address suggestions as you type, and a share button that sends a relative only the town, level and score. Colors use one orange scale with the level's word always shown, checked for color-vision deficiency in both light and dark themes.
+- **Static and private:** it runs on GitHub Pages with no backend, cookies or trackers, under a strict CSP. CI runs ruff, pytest and Node tests (97 in all) on every pull request before anything deploys.
 
 ### 🎱 Magic 8-Ball: match-night app for APA pool league teams
 
@@ -105,7 +126,7 @@ Every week the engine scans 1,000 to 3,000 liquid US stocks for pairs whose pric
   <img src="https://skillicons.dev/icons?i=kubernetes,gcp,aws,terraform,ansible,githubactions,prometheus,grafana,linux,astro&perline=10" alt="Cloud, infrastructure and observability">
 </p>
 
-**Also:** BigQuery · Spark · Hadoop · OpenAPI · htmx · vanilla ES modules · polars · numba · statsmodels · NLP · ML classification · time-series statistics · integer programming · AI-assisted engineering (agent-ready repos with per-package guides and project skills)
+**Also:** BigQuery · Spark · Hadoop · OpenAPI · htmx · MapLibre GL · GeoJSON · spatial statistics · vanilla ES modules · polars · numba · statsmodels · NLP · ML classification · time-series statistics · integer programming · AI-assisted engineering (agent-ready repos with per-package guides and project skills)
 
 ## 🗂️ More projects
 

@@ -6,17 +6,17 @@ Atlanta, Georgia 30317 • [berryscottr@gmail.com](mailto:berryscottr@gmail.com)
 
 ## Summary
 
-Backend and platform engineer with 8 years of experience building and operating production systems. Design Go services and automation on Kubernetes and GKE at The Home Depot for a platform serving more than 4,000 internal services and over 2 billion requests a day, and lead incident response for it. Own work end to end, from requirements through deployment, observability, and operational support, and apply a data-science background (M.S., Indiana University) to reliability and analysis problems.
+Backend and platform engineer with 8 years of experience building and operating production systems. Build Go services and release automation at The Home Depot for a multi-region service mesh on Kubernetes/GKE, serving 4,000+ internal services and 2B+ requests a day. Own systems from design through production support, lead incident response, and mentor engineers. M.S. in Data Science, applied to reliability and release safety.
 
 ## Technical Skills
 
 **Languages:** Go, Python, SQL, Bash; also Rust, Scala
 
-**Backend:** REST APIs, OpenAPI, PostgreSQL, GraphQL clients, server-rendered web (htmx), distributed systems
+**Backend:** REST APIs, OpenAPI, PostgreSQL, GraphQL clients, htmx, MCP servers, distributed systems
 
-**Platform & Cloud:** Kubernetes, GKE, Docker, Terraform, Ansible, AWS, Linux, Railway
+**Platform & Cloud:** Kubernetes, GKE, service mesh, Docker, Terraform, Ansible, AWS, Linux, systemd, Railway
 
-**Reliability & CI/CD:** GitHub Actions, Prometheus, Grafana, incident response and root-cause analysis, automated testing, release automation
+**Reliability & CI/CD:** GitHub Actions, Prometheus, Grafana, SLOs/SLIs, canary analysis, incident response and root-cause analysis, automated testing, release automation
 
 **Data:** BigQuery, Kafka, Elasticsearch, MongoDB, Spark, ETL pipelines, Polars, NumPy, Numba, statsmodels, NLP, machine learning
 
@@ -26,18 +26,14 @@ Backend and platform engineer with 8 years of experience building and operating 
 
 *Atlanta, Georgia*
 
-- Design and build backend services, APIs, and operational tooling in Go and Python for a Kubernetes/GKE platform serving more than 4,000 internal services and over 2 billion requests a day
-- Lead incident response, root-cause analysis, and long-term remediation for critical production issues and service disruptions
-- Own CI/CD pipelines in GitHub Actions that automate testing, validation, and deployment across Go and Python projects
-- Build observability with Prometheus, Grafana, and custom telemetry to speed up debugging and improve service reliability
-- Turn requirements from infrastructure, security, and application teams into scalable self-service tooling
-
-**Selected projects**
-
-- **Watchdog:** architected, and continue to lead, a production Go service that makes traffic-advertisement and health-validation decisions for thousands of services. Rule-based and anomaly-detection health evaluation determines service readiness and traffic eligibility. Exposes REST/JSON APIs with OpenAPI specifications, automated API documentation, and Prometheus metrics
-- **Bifrost Bot:** designed and maintain a Go Slack application on GKE that automates infrastructure promotions, service health reporting, documentation discovery, and customer escalations, integrating multiple internal systems
-- **Infrastructure validation:** created a centralized smoke-testing platform (Go, Python, GitHub Actions) that validates infrastructure health and deployment readiness, with automated certificate-expiration detection, service validation, and documentation quality checks
-- **Proxy migration data platform:** led an ETL and migration platform for moving customer services to a new proxy architecture. Python and BigQuery workflows apply NLP and machine-learning classification to identify ownership and migration requirements, reducing manual triage and speeding adoption
+- **Traffic health (Watchdog):** Created and co-maintain the Go service that decides which nodes receive live traffic. It runs against aggressive SLOs and has never missed one
+- **Release automation:** Built a pipeline that detects, risk-ranks, tests, and merges dependency updates, then promotes them in stages and halts on failure. Raised release frequency about ninefold and made it possible to ship critical CVE patches to production within three days
+- **Canary testing:** Designed the statistical release gate that tests each build under simulated load up to three times production traffic. Checks availability, success rate, latency, and systemd boot time; no regressions shipped to date
+- **Audited change control:** Automated the preparation of evidence for production changes, so each release enters the required audit process with its supporting data already gathered
+- **AI tooling:** Built an MCP server, available to the owners of 4,000+ services, that answers who changed what, and when, in plain language. Placed 2nd in an internal hackathon
+- **Incident response:** Lead response, root-cause analysis, and long-term fixes for critical production issues
+- **Technical leadership:** Mentored an engineer from first contribution to primary developer of Watchdog, and led a CI security-compliance migration that partner teams adopted
+- **Platform tooling:** Built a Go Slack app on GKE for promotions and escalations, smoke tests in GitHub Actions, and Python/BigQuery pipelines that use machine learning to support a proxy migration
 
 ### Featurespace — Implementation Engineer | Jul 2019 – Dec 2020
 

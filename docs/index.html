@@ -176,7 +176,7 @@ footer{text-align:center;color:var(--muted);font-size:13.5px;padding:24px 0 48px
     <div class="wrap" style="position:relative">
       <div class="eyebrow"><span>~/berryscottr $</span> whoami → Backend &amp; Data Engineer · Atlanta, GA</div>
       <h1>I'm a backend engineer with a focus on <em>data integrity</em> and <em>reliable processes</em>.</h1>
-      <p class="lede">I've spent eight years in backend, data, and platform engineering. Right now I'm at The Home Depot, writing Go for a platform that handles over 2 billion requests a day. In my spare time I built a free public map of solvents linked to Parkinson's disease, along with apps for my pool league and for BookTok readers and a pairs-trading research project.</p>
+      <p class="lede">I've spent eight years in backend, data, and platform engineering. Right now I'm at The Home Depot, building Go services and release automation for a service mesh that handles over 2 billion requests a day. In my spare time I built a free public map of solvents linked to Parkinson's disease, along with apps for my pool league and for BookTok readers and a pairs-trading research project.</p>
       <div class="ctas">
         <a class="btn primary" href="https://berryscottr.github.io/parkinsons-risk-factors/">▶ Search the Parkinson's map</a>
         <a class="btn" href="https://magic-8ball.up.railway.app/demo">🎱 Try Magic 8-Ball</a>
@@ -202,7 +202,7 @@ footer{text-align:center;color:var(--muted);font-size:13.5px;padding:24px 0 48px
         <div class="card"><div class="ico">⚙️</div><h3>Production Go backends</h3><p>APIs and services that make live traffic decisions at enterprise scale, with OpenAPI contracts, Prometheus metrics, and incident ownership.</p><div class="proof">Watchdog · Bifrost · Magic 8-Ball · Shelved</div></div>
         <div class="card"><div class="ico">📐</div><h3>Statistical rigor</h3><p>Walk-forward testing, pre-registration, Deflated Sharpe, and overfitting probability. I publish the results even when they're disappointing.</p><div class="proof">Pairs Engine · Parkinson's map clusters · M.S. Data Science</div></div>
         <div class="card"><div class="ico">🚢</div><h3>End-to-end ownership</h3><p>I take an app from someone's problem to a live site, and handle the data model, security, CI/CD, hosting, and docs along the way.</p><div class="proof">Parkinson's map, open source · Magic 8-Ball, in use since 2022 · Shelved, live daily</div></div>
-        <div class="card"><div class="ico">🛡️</div><h3>Reliability &amp; CI/CD</h3><p>CI as the deploy gate: race-enabled tests against real databases, vulnerability scans, browser smoke tests, and branch policies enforced in code.</p><div class="proof">GitHub Actions · Railway · GKE · Shelved CI</div></div>
+        <div class="card"><div class="ico">🛡️</div><h3>Reliability &amp; CI/CD</h3><p>CI as the deploy gate: race-enabled tests against real databases, vulnerability scans, browser smoke tests, and branch policies enforced in code.</p><div class="proof">Release automation · Canary testing · Shelved CI</div></div>
         <div class="card"><div class="ico">🧪</div><h3>Data engineering</h3><p>Resumable, validated ingestion pipelines; Parquet and BigQuery; NLP and ML classification applied to messy operational data.</p><div class="proof">Migration ETL · market-data ingest · Parkinson's map (EPA + 22 states)</div></div>
         <div class="card"><div class="ico">🤖</div><h3>AI-assisted engineering</h3><p>Repos built so coding agents can work safely: per-package guides, architecture decision records, project skills, and hard guardrails. AI writes the first draft, and both a person and CI check it.</p><div class="proof">All four flagship projects · Shelved puzzle skill</div></div>
       </div>
@@ -295,12 +295,16 @@ footer{text-align:center;color:var(--muted);font-size:13.5px;padding:24px 0 48px
         <div class="job">
           <header><h3>The Home Depot</h3><span class="when">Dec 2020 → present · Atlanta</span></header>
           <div class="role">Systems Engineer II</div>
-          <p>Backend services, automation platforms, and operational tooling on Kubernetes/GKE, serving 4,000+ internal services and 2B+ requests a day. I lead incident response and root-cause analysis for critical production issues.</p>
+          <p>I build Go services and release automation for a multi-region service mesh on Kubernetes/GKE, serving 4,000+ internal services and 2B+ requests a day. I also lead incident response when something breaks.</p>
           <div class="subprojects">
-            <div class="sp"><b>Watchdog</b><span>Go service for traffic advertisement and health validation, with anomaly detection, REST/OpenAPI, and Prometheus metrics.</span></div>
-            <div class="sp"><b>Bifrost Bot</b><span>Go Slack app on GKE that automates promotions, health reporting, docs discovery, and escalations.</span></div>
-            <div class="sp"><b>Infra validation</b><span>Centralized smoke testing, certificate-expiry detection, and doc-quality checks via GitHub Actions.</span></div>
-            <div class="sp"><b>Migration ETL</b><span>BigQuery and Python pipelines using NLP and ML to classify ownership for a proxy migration.</span></div>
+            <div class="sp"><b>Watchdog</b><span>A Go service that decides which nodes receive live traffic. It runs against aggressive SLOs and has never missed one.</span></div>
+            <div class="sp"><b>Release automation</b><span>A pipeline that takes dependency updates from detection to production in stages and halts on failure. Critical CVE patches can ship within three days.</span></div>
+            <div class="sp"><b>Canary testing</b><span>A statistical release gate that tests each build under simulated load, up to three times production traffic, before it can ship.</span></div>
+            <div class="sp"><b>Change control</b><span>Automated evidence gathering, so each production release enters the required audit process with its supporting data ready.</span></div>
+            <div class="sp"><b>Change-audit MCP server</b><span>An AI tool, available to the owners of 4,000+ services, that answers who changed what, and when. 2nd place in an internal hackathon.</span></div>
+            <div class="sp"><b>Bifrost Bot</b><span>A Go Slack app on GKE that automates promotions, health reporting, documentation search, and escalations.</span></div>
+            <div class="sp"><b>Infra validation</b><span>Smoke tests (Go, Python, GitHub Actions) for deployment readiness, certificate expiry, and documentation quality.</span></div>
+            <div class="sp"><b>Migration ETL</b><span>Python and BigQuery pipelines that use NLP and ML to classify service ownership for a proxy migration.</span></div>
           </div>
         </div>
         <div class="job past">
@@ -326,7 +330,7 @@ footer{text-align:center;color:var(--muted);font-size:13.5px;padding:24px 0 48px
         <div class="skill"><h4>Languages</h4><div class="tags"><span class="hi">Go</span><span class="hi">Python</span><span class="hi">SQL</span><span>Bash</span><span>Rust</span><span>Scala</span></div></div>
         <div class="skill"><h4>Backend</h4><div class="tags"><span class="hi">REST &amp; OpenAPI</span><span class="hi">PostgreSQL</span><span>GraphQL clients</span><span>htmx / server-rendered UI</span><span>Distributed systems</span></div></div>
         <div class="skill"><h4>Data &amp; ML</h4><div class="tags"><span class="hi">BigQuery</span><span class="hi">Statistics &amp; time series</span><span>Polars · NumPy · Numba</span><span>Kafka</span><span>Spark · Hadoop</span><span>NLP</span><span>ML classification</span><span>Integer programming</span><span>Spatial statistics</span><span>GeoJSON · MapLibre</span></div></div>
-        <div class="skill"><h4>Cloud &amp; Ops</h4><div class="tags"><span class="hi">Kubernetes · GKE</span><span class="hi">Docker</span><span class="hi">GitHub Actions</span><span>Terraform</span><span>Ansible</span><span>AWS</span><span>Prometheus · Grafana</span><span>Linux</span></div></div>
+        <div class="skill"><h4>Cloud &amp; Ops</h4><div class="tags"><span class="hi">Kubernetes · GKE</span><span class="hi">Docker</span><span class="hi">GitHub Actions</span><span>Terraform</span><span>Ansible</span><span>AWS</span><span>Prometheus · Grafana</span><span>Service mesh</span><span>SLOs · canary analysis</span><span>Linux · systemd</span></div></div>
       </div>
     </div>
   </section>

@@ -112,10 +112,14 @@ Every week the engine scans 1,000 to 3,000 liquid US stocks for pairs whose pric
 
 | Project | What I built |
 |---|---|
-| **Watchdog** | A production Go service that decides traffic advertisement and health validation for thousands of services, using rule-based and anomaly-detection health evaluation. It exposes REST/OpenAPI endpoints and Prometheus metrics. |
-| **Bifrost Bot** | A Go Slack app on GKE that automates infrastructure promotions, health reporting, documentation discovery, and escalations. |
-| **Infra validation** | A centralized smoke-testing platform (Go, Python, GitHub Actions) that checks deployment readiness, certificate expiry, and documentation quality. |
-| **Migration ETL** | Python and BigQuery pipelines that use NLP and ML to classify service ownership and drive a proxy-architecture migration. |
+| **Watchdog** | A Go service that decides which nodes receive live traffic. It runs against aggressive SLOs and has never missed one. |
+| **Release automation** | A pipeline that takes dependency updates from detection to production in stages and halts on failure. Critical CVE patches can ship within three days. |
+| **Canary testing** | A statistical release gate that tests each build under simulated load, up to three times production traffic, before it can ship. |
+| **Change control** | Automated evidence gathering, so each production release enters the required audit process with its supporting data ready. |
+| **Change-audit MCP server** | An AI tool, available to the owners of 4,000+ services, that answers who changed what, and when. 2nd place in an internal hackathon. |
+| **Bifrost Bot** | A Go Slack app on GKE that automates promotions, health reporting, documentation search, and escalations. |
+| **Infra validation** | Smoke tests (Go, Python, GitHub Actions) for deployment readiness, certificate expiry, and documentation quality. |
+| **Migration ETL** | Python and BigQuery pipelines that use NLP and ML to classify service ownership for a proxy migration. |
 
 <sub>Earlier: Implementation Engineer at <b>Featurespace</b> (fraud-detection platforms on AWS with Kafka, Elasticsearch, and MongoDB) and at <b>Noble Systems</b> (PostgreSQL, Linux, deployment automation). Full details in the <a href="resume/RESUME.md">resume</a>.</sub>
 
